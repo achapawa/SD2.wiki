@@ -216,7 +216,7 @@ System setting
 
 
                                                                                                                                                                            
-![pawan] (System Analysis/to/img.jpg "Title")
+![pawan] (/System Analysis/Bhandari2.png)
 
 
 
