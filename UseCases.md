@@ -216,7 +216,7 @@ System setting
 
 
                                                                                                                                                                            
-![pawan] (/C:\GitProjects\Gradle\SD2\SD2.wiki\System Analysis/to/img.jpg "Title")
+![pawan] (System Analysis/to/img.jpg "Title")
 
 
 
