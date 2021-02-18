@@ -216,4 +216,4 @@ System setting
 
 
                                                                                                                                                                            
-                                                                                                                                
+                                                                                                                                ![alt text](C:\GitProjects\Gradle\SD2\SD2.wiki\System Analysis/to/img.jpg "profile moodle")
