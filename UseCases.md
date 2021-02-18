@@ -216,7 +216,9 @@ System setting
 
 
                                                                                                                                                                            
-![pawan] (/System Analysis/Bhandari2.png)
+![pawan] (../System Analysis/Bhandari2.png)
+
+
 
 
 
