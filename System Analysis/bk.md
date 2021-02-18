@@ -1,1 +1,1 @@
-![pawan] (../Bhandari2.png/to/Bhandari2.jpg)
+[[images/Bhandari2.png]]
