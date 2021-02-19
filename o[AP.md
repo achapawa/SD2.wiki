@@ -1,1 +1,0 @@
-![ajakja](../Bhandari2.png)
